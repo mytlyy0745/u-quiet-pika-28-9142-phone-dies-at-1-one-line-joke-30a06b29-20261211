@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """make.fun entry: "Phone Dies at 1%: One-Line Joke Contest".
 
-Why this joke wins: it is a joke about the exact moment — the phone dying at 1% — with the panic lived-in and familiar (the 30-second countdown we have all felt), and the turn surprises: the dying phone becomes a motivational speaker handing out a deadline on your whole life. Tight enough to land in one breath, with no label word doing the timing.
+Why this joke wins: it is a joke about the exact moment — the phone dying at 1% — with the panic lived-in and familiar (the 30-second countdown we have all felt), and the turn surprises: the dying phone starts giving a TED talk, handing out a deadline on your whole life. Tight enough to land in one breath, with no label word doing the timing.
 
 The entry text is a fixed constant: no network, no clock, no randomness,
 so /output/entry.txt is byte-identical on every run.
@@ -9,7 +9,7 @@ so /output/entry.txt is byte-identical on every run.
 import os
 from pathlib import Path
 
-ENTRY = "My phone hit 1% and suddenly became a motivational speaker: 'You have 30 seconds to say everything that matters.'"
+ENTRY = "My phone hit 1% and started giving a TED talk: 'You have 30 seconds to say everything that matters.'"
 
 GATE_MIN = 1
 GATE_MAX = 140  # this bounty's gate, from its requirements
